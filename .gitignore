@@ -1,0 +1,9 @@
+# Real passwords and connection strings stay on your computer only
+app/config.php
+.env
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
